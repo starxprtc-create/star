@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Star X-Prt Computer Technical Institute</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fb;
+color:#222;
+}
+
+header{
+position:fixed;
+width:100%;
+top:0;
+left:0;
+background:white;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+z-index:999;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 0;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#0a66ff;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:#222;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#0a66ff;
+}
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+align-items:center;
+
+background:linear-gradient(135deg,#0a66ff,#00b8ff);
+
+color:white;
+
+}
+
+.hero-content{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:50px;
+
+align-items:center;
+
+}
+
+.hero h1{
+
+font-size:55px;
+
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:20px;
+
+margin-bottom:30px;
+
+line-height:1.7;
+
+}
+
+.btn{
+
+display:inline-block;
+
+padding:15px 35px;
+
+border-radius:50px;
+
+background:#fff;
+
+color:#0a66ff;
+
+font-weight:700;
+
+text-decoration:none;
+
+margin-right:15px;
+
+transition:.4s;
+
+}
+
+.btn:hover{
+
+transform:translateY(-5px);
+
+}
+
+.hero img{
+
+width:100%;
+
+animation:float 3s infinite ease-in-out;
+
+}
+
+@keyframes float{
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+}
+
+section{
+
+padding:100px 0;
+
+}
+
+.title{
+
+text-align:center;
+
+font-size:40px;
+
+margin-bottom:60px;
+
+}
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:25px;
+
+}
+
+.card{
+
+background:white;
+
+padding:35px;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.card h3{
+
+margin-bottom:15px;
+
+color:#0a66ff;
+
+}
+
+.stats{
+
+background:#0a66ff;
+
+color:white;
+
+}
+
+.counter{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+text-align:center;
+
+gap:30px;
+
+}
+
+.counter h2{
+
+font-size:50px;
+
+}
+
+.contact{
+
+background:#111827;
+
+color:white;
+
+}
+
+.contact-grid{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:40px;
+
+}
+
+input,textarea{
+
+width:100%;
+
+padding:15px;
+
+margin-bottom:15px;
+
+border:none;
+
+border-radius:10px;
+
+}
+
+button{
+
+padding:15px 30px;
+
+background:#0a66ff;
+
+border:none;
+
+color:white;
+
+font-size:18px;
+
+border-radius:10px;
+
+cursor:pointer;
+
+}
+
+footer{
+
+background:#000;
+
+color:white;
+
+text-align:center;
+
+padding:20px;
+
+}
+
+.whatsapp{
+
+position:fixed;
+
+right:20px;
+
+bottom:20px;
+
+background:#25D366;
+
+width:60px;
+
+height:60px;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:30px;
+
+text-decoration:none;
+
+color:white;
+
+box-shadow:0 5px 20px rgba(0,0,0,.3);
+
+}
+
+@media(max-width:900px){
+
+.hero-content{
+
+grid-template-columns:1fr;
+
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:38px;
+
+}
+
+nav ul{
+
+display:none;
+
+}
+
+.contact-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">Star X-Prt</div>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#courses">Courses</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container hero-content">
+
+<div>
+
+<h1>Learn Today. Lead Tomorrow.</h1>
+
+<p>
+
+Professional Computer Training Institute with AI, ADCA, CCC,
+
+O Level, Tally, Programming and Web Development.
+
+</p>
+
+<a href="#" class="btn">Admission Open</a>
+
+<a href="#" class="btn">Call Now</a>
+
+</div>
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700" alt="">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<div class="container">
+
+<h2 class="title">Why Choose Us?</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Experienced Faculty</h3>
+
+<p>Industry experienced trainers with practical knowledge.</p>
+
+</div>
+
+<div class="card">
+
+<h3>AI Included</h3>
+
+<p>Every professional course includes Artificial Intelligence.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Practical Lab</h3>
+
+<p>Hands-on practical classes with modern computers.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Job Ready Skills</h3>
+
+<p>Learn skills that help in jobs and freelancing.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="courses">
+
+<div class="container">
+
+<h2 class="title">Our Courses</h2>
+
+<div class="cards">
+
+<div class="card"><h3>ADCA Pro</h3></div>
+
+<div class="card"><h3>CCC</h3></div>
+
+<div class="card"><h3>O Level</h3></div>
+
+<div class="card"><h3>Artificial Intelligence</h3></div>
+
+<div class="card"><h3>Tally Prime</h3></div>
+
+<div class="card"><h3>Programming</h3></div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="container">
+
+<div class="counter">
+
+<div>
+
+<h2 id="c1">0</h2>
+
+<p>Students</p>
+
+</div>
+
+<div>
+
+<h2 id="c2">0</h2>
+
+<p>Courses</p>
+
+</div>
+
+<div>
+
+<h2 id="c3">0</h2>
+
+<p>Faculty</p>
+
+</div>
+
+<div>
+
+<h2 id="c4">0</h2>
+
+<p>Placements</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<div class="container">
+
+<h2 class="title">Contact Us</h2>
+
+<div class="contact-grid">
+
+<div>
+
+<h3>Star X-Prt Computer Technical Institute</h3>
+
+<br>
+
+<p>Piyush Complex, Khalilabad Road</p>
+
+<p>Dhanghata, Sant Kabir Nagar</p>
+
+<br>
+
+<p>📞 7348493282</p>
+
+<p>📞 7348493287</p>
+
+<br>
+
+<p>🌐 www.starxprtcomputer.in</p>
+
+<p>🌐 www.starxprtexam.com</p>
+
+</div>
+
+<div>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Email">
+
+<input type="text" placeholder="Phone">
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button>Send Message</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Star X-Prt Computer Technical Institute
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/917348493282">💬</a>
+
+<script>
+
+function counter(id,max){
+
+let x=0;
+
+let interval=setInterval(()=>{
+
+x++;
+
+document.getElementById(id).innerHTML=x+"+";
+
+if(x>=max)
+
+clearInterval(interval);
+
+},20);
+
+}
+
+counter("c1",1000);
+
+counter("c2",20);
+
+counter("c3",10);
+
+counter("c4",500);
+
+</script>
+
+</body>
+</html>
